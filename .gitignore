@@ -1,0 +1,17 @@
+# Dependencies
+/vendor/
+
+# Environment / local config overrides
+.env
+
+# OS / editor
+.DS_Store
+Thumbs.db
+*.swp
+.idea/
+.vscode/
+
+# PHPUnit
+.phpunit.result.cache
+.phpunit.cache/
+/coverage/
